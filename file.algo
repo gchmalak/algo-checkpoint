@@ -1,0 +1,27 @@
+ALGORITHM CountSentence
+VAR
+    ch: CHARACTER;
+    S, w, V: INTEGER;
+
+BEGIN
+    length := 0;
+    word := 1;
+    vowel := 0;
+    Read(ch);
+    // while character is not . then the sentence doesn't end yet
+    WHILE( ch != '.') DO     
+    length := length + 1;
+    // calculates spaces with words
+        IF( ch == ' ') THEN
+            word := word + 1;
+        ENDIF;
+    IF (( ch=='a') OR (ch =='o') OR (ch=='i') OR (ch=='u') OR (ch=='e') OR (ch=='y') OR (ch=='A')
+    OR (ch =='O') OR (ch=='I') OR (ch=='U') OR (ch=='E') OR (ch=='Y')) THEN {
+     vowel := vowel+1;
+    } 
+    Read(ch);
+    ENDWHILE;
+    Write("length:" , length);
+    Write("words:" ,word);
+    Write("vowels:" ,vowel);
+END
