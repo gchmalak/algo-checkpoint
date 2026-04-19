@@ -15,12 +15,14 @@ BEGIN
         IF( ch == ' ') THEN
             word := word + 1;
         ENDIF;
+        // counting vowels
     IF (( ch=='a') OR (ch =='o') OR (ch=='i') OR (ch=='u') OR (ch=='e') OR (ch=='y') OR (ch=='A')
     OR (ch =='O') OR (ch=='I') OR (ch=='U') OR (ch=='E') OR (ch=='Y')) THEN {
      vowel := vowel+1;
     } 
     Read(ch);
     ENDWHILE;
+    // display
     Write("length:" , length);
     Write("words:" ,word);
     Write("vowels:" ,vowel);
